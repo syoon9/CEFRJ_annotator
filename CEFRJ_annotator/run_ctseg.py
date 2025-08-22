@@ -138,7 +138,6 @@ def process_ctseg(indir, outdir):
             output = json.dumps(data,  ensure_ascii=True, indent=2)
             out_file.write(output)
 
-
         print(f"Created JSON file: {out_json_path}")
  
 

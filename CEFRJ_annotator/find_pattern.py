@@ -29,6 +29,8 @@ class PatternItem:
         self.pattern_id = pattern_id
         self.regex = regex
         # Properties set to None by default (can be assigned later)
+        self.CEFR = None
+        self.grammatical_category = None
         self.explanation = None
         self.sentence_type = None
         self.start_word_index = None
@@ -42,14 +44,18 @@ class PatternItem:
         end_word_index, and actual_string.
         """
         output = (f"pattern_id={self.pattern_id}, "
+                f"CEFR={self.CEFR}, "
                 f"explanation={self.explanation}, "
+                f"grammatical_category={self.grammatical_category}, "
                 f"start_word_index={self.start_word_index}, "
                 f"end_word_index={self.end_word_index}, "
                 f"actual_string={self.actual_string}")
         return output
     def _get(self):
         output = {"pattern_id": self.pattern_id,
+                  "CEFR": self.CEFR,
                   "explanation": self.explanation,
+                  "grammatical_category": self.grammatical_category,
                   "start_word_index": self.start_word_index,
                   "end_word_index": self.end_word_index,
                   "actual_string": self.actual_string}
@@ -66,6 +72,8 @@ def load_regex_patterns(regex_file):
             pattern_id = df.loc[idx, 'pattern_id']
             pattern = PatternItem(pattern_id, regex)
             pattern.explanation = df.loc[idx, 'grammatical_item']
+            pattern.grammatical_category = df.loc[idx, 'eng_grammatical_category']
+            pattern.CEFR = df.loc[idx, 'CEFRLevel']
             regexes.append(pattern)
     except IOError:
         print(f"Could not open {regex_file}. Please make sure the file exists or check permissions.")

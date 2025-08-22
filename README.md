@@ -21,7 +21,11 @@ This repository contains a Python script designed to detect CEFR (Common Europea
 
 To use the script, run the following command:
 
-python main.py your_config_path your_input_text
+python main.py /path/to/config.ini "your input text"
+
+Where:
+/path/to/config.ini is the file path to the configuration file containing your regex_file and tree_tagger_cmd paths.
+"your input text" is the text you want the script to process.
 
 e.g., main.py config.ini "Why do n't you join our club ?"
 

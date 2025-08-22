@@ -3,6 +3,11 @@ import subprocess
 
 tag_separator = ' '
 
+def get_token_from_text(sent, nlp):
+    doc = nlp(sent)
+    tokens = [token.text for token in doc]
+    return ' '.join(tokens)
+
 def preprocess_line(line: str) -> str:
     """
     Apply the same text substitutions as in the Perl script to a single line of text.

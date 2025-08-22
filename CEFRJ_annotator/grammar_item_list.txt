@@ -1,0 +1,266 @@
+:q
+ID	Grammar Item	CEFR Level
+1	Personal pronoun (nominative case) (I) + be: I am	A1
+2	Personal pronoun (nominative case) (you) + be: You are	A1
+3	Personal pronoun (nominative case) (he/she) + be: He/She is	A1
+4	Personal pronoun (nominative case) (we) + be: We are	A1
+5	Personal pronoun (nominative case) (they) + be: They are	A1
+6	Personal pronoun (possessive case): my/our/your/her/their	A1
+7	Personal pronoun (objective case): me/us/him/her/them	A1
+8	Demonstrative pronoun (this/that) + be: This/That is	A1
+9	Demonstrative pronoun (these/those) + be: These/Those are	A1
+10	Demonstrative pronoun (it) + be: It is	A1
+11	Demonstrative adjective (this/that + noun)	A1
+12	Demonstrative adjective (these/those + noun)	A1
+13	Indefinite article	A1
+14	Definite article	A1
+15	Determiner (some/any)	A1
+16	Determiner (no)	A1
+17	Determiner (another)	A1
+18	much + uncountable noun	A1
+19	little + uncountable noun	A2
+20	few + plural noun	A2
+21	Prepositions	A2
+22	Possessive pronouns	A1
+23	Reflexive pronouns	A2
+24	Indefinite pronouns (-thing/-one/-body)	A1
+25	Indefinite pronoun (supportive word "ones")	A1
+26	Indefinite pronoun (none)	A2
+27	Reciprocal pronoun (each other)	B1
+28	Reciprocal pronoun (one another)	B1
+29	Pronoun (others) (excluding "the others")	B1
+30	Pronoun (the other/others)	B1
+31	-thing + adjective	A2
+32	Adverb (frequency)	A2
+33	Adverb (emphasis)	B1
+34	Adverb (manner)	B2
+35	Adverb (negation)	B1
+36	Adverb (quasi-negation)	B1
+37	Comparison of equality (as + adjective/adverb + as)	A2
+38	Comparative (superiority) (-er) (including irregular forms like "better")	A1
+39	Comparative (superiority) (more + adjective/adverb)	A2
+40	Superlative (superiority) (-est) (including irregular forms like "best")	A1
+41	Superlative (superiority) (most + adjective/adverb)	A2
+42	Comparative (inferiority)	B1
+43	Adjective/adverb + enough	B1
+44	too + adjective/adverb + to-infinitive	B1
+45	so + adjective/adverb + (that) clause	B1
+46	such (+a/an) + adjective + noun	B1
+47	so + adjective + a/an + noun	B1
+48	too + adjective + a/an + noun	B1
+49	Comparative and comparative (same comparative)	B1
+50	the + comparative (...), the + comparative	B2
+51	Emphasis of comparative (e.g., even)	B1
+52	Emphasis of superlative (e.g., by far)	B1
+53	Emphasis with do/does	B1
+54	Emphasis with did	B1
+55	Phrasal verbs (verb + particle)	B2
+56	Phrasal verbs (verb + noun phrase/pronoun + particle)	B2
+57	Phrasal verbs (verb + particle + preposition + noun phrase/pronoun)	B2
+58	Tense/aspect (present) (be verb)	A1
+59	Tense/aspect (present) (general verb, except third-person singular)	A1
+60	Tense/aspect (present) (general verb, third-person singular)	A1
+61	Tense/aspect (present continuous)	A1
+62	Tense/aspect (present perfect)	A2
+63	Tense/aspect (present perfect continuous)	B2
+64	Tense/aspect (past) (be verb)	A1
+65	Tense/aspect (past) (general verb)	A1
+66	Tense/aspect (past continuous)	A2
+67	Tense/aspect (past perfect)	B1
+68	Tense/aspect (past perfect continuous)	B2
+69	Tense/aspect (future)	A1
+70	Tense/aspect (future continuous)	B1
+71	Tense/aspect (future perfect)	B2
+72	Tense/aspect (future perfect continuous)	B2
+73	Passive voice (present)	A1
+74	Passive voice (present continuous)	B2
+75	Passive voice (present perfect)	B2
+76	Passive voice (past)	A2
+77	Passive voice (past continuous)	B2
+78	Passive voice (past perfect)	B2
+79	Passive voice (future)	B1
+80	Passive voice (future continuous)	B2
+81	Passive voice (future perfect)	B2
+82	Passive voice (modal verbs)	B1
+83	Passive voice (modal verbs + continuous)	B2
+84	Passive voice (modal verbs + perfect)	B2
+85	Passive voice (give/pass/send/show/teach/tell with indirect object as subject)	B2
+86	Passive voice (give/pass/send/show/teach/tell with direct object as subject)	B2
+87	get + past participle	B1
+88	to-infinitive (to DO)	A2
+89	Negative form of to-infinitive (not to DO)	B1
+90	Perfect to-infinitive	B2
+91	Passive to-infinitive	B2
+92	Perfect passive to-infinitive	B2
+93	to-infinitive with logical subject	B1
+94	-thing + to-infinitive	B1
+95	in order to DO	B2
+96	in order not to DO	B2
+97	so as to DO	B2
+98	so as not to DO	B2
+99	be to DO	B1
+100	be about to DO	B2
+101	Verb + to-infinitive	A2
+102	Verb + not + to-infinitive	B1
+103	Verb + object + to-infinitive	A1
+104	Verb + object + not + to-infinitive	B2
+105	Verb -ing form	A2
+106	not + verb -ing form	B2
+107	having + past participle	B2
+108	being + past participle	B2
+109	having been + past participle	B2
+110	Preposition + verb -ing form	A1
+111	Gerund with logical subject (possessive pronoun)	B2
+112	Verb + verb -ing form	A2
+113	Verb + not + verb -ing form	B2
+114	Verb + object + verb -ing form	A2
+115	Verb + object + not + verb -ing form	B2
+116	Imperative sentences (be verb)	B1
+117	Imperative sentences (general verb)	A1
+118	Emphasis in affirmative imperative sentences with do	A2
+119	Please + affirmative imperative sentence	A1
+120	Let's	A1
+121	Modal verbs (be able to)	B1
+122	Modal verbs (be going to)	A2
+123	Modal verbs (can)	A2
+124	Modal verbs (could)	B1
+125	Modal verbs (dare (to))	B2
+126	Modal verbs (had better)	B1
+127	Modal verbs (have to)	A2
+128	Modal verbs ((have) got to)	B1
+129	Modal verbs (may)	B1
+130	Modal verbs (may as well)	B2
+131	Modal verbs (may well)	B2
+132	Modal verbs (might)	B1
+133	Modal verbs (might as well)	B1
+134	Modal verbs (might well)	B2
+135	Modal verbs (must)	B1
+136	Modal verbs (need (to))	A2
+137	Modal verbs (ought to)	B1
+138	Modal verbs (shall)	B1
+139	Modal verbs (should)	B1
+140	Modal verbs (used to)	B1
+141	Modal verbs (will)	A2
+142	Modal verbs (would)	B1
+143	Modal verbs (would rather)	B1
+144	Modal verbs + continuous	B1
+145	Modal verbs + perfect	B2
+146	There of existence (There + be)	A1
+147	There of existence (perfect)	B1
+148	There of existence (modal verbs)	B1
+149	Here of existence (Here is/are)	A1
+150	Coordinating conjunctions	A1
+151	that-clause (appositive)	B2
+152	that-clause (object)	A1
+153	wh-clause (object) (excluding "whether")	B1
+154	whether-clause	B1
+155	Adverbial clause (when)	A1
+156	Adverbial clause (if)	A2
+157	Adverbial clause (as)	A2
+158	Adverbial clause (as soon as)	B1
+159	Adverbial clause (by the time)	B1
+160	Adverbial clause (so that)	B1
+161	Subordinate clauses	B1
+	(main subordinating conjunctions other than as/if/that/when/whether)	
+162	Omission of that in subordinate clauses (e.g., hope/know/think)	A1
+163	It as a formal subject + to-infinitive	A2
+164	It as a formal object + to-infinitive	B2
+165	It as a formal subject + that-clause	B1
+166	It as a formal object + that-clause	B1
+167	wh-word + to-infinitive	B1
+168	Present participle modifying a noun (pre-position)	A1
+169	Present participle modifying a noun (post-position)	A1
+170	Past participle modifying a noun (pre-position)	A1
+171	Past participle modifying a noun (post-position)	A1
+172	Relative pronoun (nominative) (who)	B1
+173	Relative pronoun (nominative) (which)	B1
+174	Relative pronoun (nominative) (that)	B1
+175	Relative pronoun (objective) (who)	B2
+176	Relative pronoun (objective) (whom)	B2
+177	Relative pronoun (objective) (which)	B2
+178	Relative pronoun (objective) (that)	B2
+179	Omission of relative pronoun (objective)	A2
+180	Relative pronoun (possessive)	B1
+181	Relative pronoun (non-restrictive clause)	B1
+182	Pseudo-relative pronoun (as)	B2
+183	Compound relative pronoun (what)	A2
+184	Preposition + relative pronoun	B1
+185	Relative adverb (with antecedent)	A2
+186	Relative adverb (without antecedent)	B1
+187	Relative adverb (non-restrictive clause)	B1
+188	wh-ever	B2
+189	Preposition stranding in relative clauses	B1
+190	Exclamatory sentence (How + adjective/adverb)	A2
+191	Exclamatory sentence (How alone)	A2
+192	Exclamatory sentence (What)	A2
+193	Tag question (following affirmative sentence)	B1
+194	S + V	A2
+195	S + V (become/feel/go/look/seem/sound) + C (adjective)	B1
+196	S + V + O	A2
+197	S + V (give/pass/send/show/teach/tell) + indirect object + direct object	B1
+198	S + V (give/pass/send/show/teach/tell) + direct object + to + indirect object	B1
+199	S + V (make) + O + C (adjective)	B1
+200	Reported speech (explain/report/say)	A2
+201	Reported speech (tell)	B1
+202	Indirect questions (decide/explain/know/learn/see/understand/wonder)	A2
+203	Indirect questions (ask/remind/show/teach/tell)	B1
+204	Cleft sentence (emphasizing prepositional phrase/adverb)	B2
+205	Pseudo-cleft sentence with what	B2
+206	Causative construction (have/let/make)	A2
+207	have/get + object + past participle	B2
+208	get + object + present participle	B1
+209	ask/tell + object + to-infinitive	B1
+210	Perception verbs + bare infinitive	B2
+211	Perception verbs + present participle	B2
+212	Perception verbs + past participle	B2
+213	Participial construction (present participle at the beginning)	B2
+214	Participial construction (past participle at the beginning)	B2
+215	Subjunctive past in if-clauses (past tense verb in if-clause)	B2
+216	Subjunctive past perfect in if-clauses (past perfect verb in if-clause)	B2
+217	Subjunctive present in that-clauses (bare infinitive in that-clause)	B2
+218	wish + subjunctive past	B2
+219	wish + subjunctive past perfect	B2
+220	as if/though + subjunctive past	B1
+221	as if/though + subjunctive past perfect	B2
+222	if only + subjunctive past	B2
+223	if only + subjunctive past perfect	B2
+224	should in if-clauses	B2
+225	Subjunctive inversion for past subjunctive	B2
+226	Subjunctive inversion for past perfect subjunctive	B2
+227	Inversion using should	B2
+228	if it were/was not for ...	B2
+229	were it not for ...	B2
+230	if it hadn't been for ...	B2
+231	had it not been for ...	B2
+232	Inversion (So + be/have/do/modal verb + personal pronoun)	B2
+233	Inversion (Neither/nor + be/have/do/modal verb + personal pronoun)	B2
+234	Inversion (Hardly/Little/Never/No sooner/Scarcely/Seldom ...)	B2
+235	Interrogative sentence (Why ...?)	A1
+236	Interrogative sentence (When ...?)	A1
+237	Interrogative sentence (Who ...?)	A1
+238	Interrogative sentence (Whom ...?)	A1
+239	Interrogative sentence (What ...?)	A1
+240	Interrogative sentence (What + noun ...?)	A1
+241	Interrogative sentence (Which ...?)	A1
+242	Interrogative sentence (Which + noun ...?)	A1
+243	Interrogative sentence (Whose ...?)	A2
+244	Interrogative sentence (Whose + noun ...?)	A2
+245	Interrogative sentence (Where ...?)	A1
+246	Interrogative sentence (How ...?)	A2
+247	Interrogative sentence (How + adjective/adverb ...?)	B1
+248	Interrogative sentence (Preposition + interrogative ...?)	B1
+249	Functional interrogative (Can you ...?)	A1
+250	Functional interrogative (Could you ...?)	A2
+251	Functional interrogative (Will you ...?)	A2
+252	Functional interrogative (Would you ...?)	A1
+253	Functional interrogative (Can I ...?)	A1
+254	Functional interrogative (Could I ...?)	A2
+255	Functional interrogative (May I ...?)	B1
+256	Functional interrogative (Shall I ...?)	A2
+257	Functional interrogative (Shall we ...?)	A2
+258	Functional interrogative (Should I ...?)	A2
+259	Functional interrogative (Why don't you ...?)	A2
+260	Functional interrogative (Why don't we ...?)	A2
+261	Functional interrogative (Why not ...?)	A2
+262	Functional interrogative (How about ...?)	A1
+263	Functional interrogative (What about ...?)	A1
